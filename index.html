@@ -1,10 +1,10 @@
 <!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}[hidden]{display:none!important}body{margin:0}img{max-width:100%}</style><title>Labo Techno</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="theme-color" content="#1f4fd1">
+<meta name="theme-color" content="#2a1e17">
 <meta name="description" content="Révisions de technologie professionnelle : CAP Pâtissier, CAP Boulanger, CAP Charcutier-traiteur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* Layout : une colonne d'application (max 560 px), barre du haut collante, barre d'onglets en bas.
    Univers : inox du labo (gris acier froids) + bleu cobalt des gants et pansements alimentaires. */
@@ -16,6 +16,7 @@
   --f-display:"Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
   --r:12px;
+  --hero:var(--accent); --hero-ink:var(--accent-ink); --hero-muted:var(--accent-ink); --hero-acc:var(--accent-ink); --hero-sunk:rgba(255,255,255,.25);
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
   --bg:#0e141a; --surface:#16202a; --sunk:#1c2834; --ink:#e9eff5; --muted:#a1afbc; --line:#2b3a48;
@@ -234,9 +235,11 @@ details.sec>summary .vid{font-family:var(--f-body);font-size:12px;font-weight:70
 .jauge{color:var(--accent);letter-spacing:2px}
 
 /* ---------- modèles d'interface ---------- */
-:root[data-skin="fournil"]{--bg:#f6efe4;--surface:#fffaf2;--sunk:#efe4d3;--ink:#2b1d12;--muted:#6b5646;--line:#e2d3bf;--accent:#b0441a;--accent-ink:#ffffff;--tint:#f7e2d4;--ok:#2f6b2a;--ok-tint:#e2efd9;--warn:#9a5600;--warn-tint:#fbeedb;--bad:#b0261c;--bad-tint:#fbe3e0}
-@media (prefers-color-scheme: dark){:root[data-skin="fournil"]:not([data-theme="light"]){--bg:#1b140f;--surface:#261c15;--sunk:#30241b;--ink:#f4eadf;--muted:#c4ae9b;--line:#3d2f24;--accent:#f08a52;--accent-ink:#1b0f08;--tint:#3a2418;--ok:#8fd17f;--ok-tint:#1e2e19;color-scheme:dark}}
-:root[data-skin="fournil"][data-theme="dark"]{--bg:#1b140f;--surface:#261c15;--sunk:#30241b;--ink:#f4eadf;--muted:#c4ae9b;--line:#3d2f24;--accent:#f08a52;--accent-ink:#1b0f08;--tint:#3a2418;--ok:#8fd17f;--ok-tint:#1e2e19;color-scheme:dark}
+:root[data-skin="fournil"]{--bg:#f6f1e9;--surface:#ffffff;--sunk:#ede4d6;--ink:#2a1e17;--muted:#6b5a4e;--line:#e6dccd;--accent:#a3501a;--accent-ink:#ffffff;--tint:#fbe6d4;--ok:#2e6b3e;--ok-tint:#e2efe4;--warn:#9a5600;--warn-tint:#fbeedb;--bad:#a8322a;--bad-tint:#f7e1df;--hero:#2a1e17;--hero-ink:#f6f1e9;--hero-muted:#cfc3b6;--hero-acc:#e9a35f;--hero-sunk:#4a3a2f;--r:16px;--f-display:"Fraunces", Georgia, serif;--f-body:"Inter", "Segoe UI", system-ui, sans-serif}
+:root[data-skin="fournil"] h1,:root[data-skin="fournil"] h2,:root[data-skin="fournil"] h3{font-weight:600;letter-spacing:-.01em}
+:root[data-skin="fournil"] .btn{border-radius:14px}:root[data-skin="fournil"] .opt{border-radius:14px}
+@media (prefers-color-scheme: dark){:root[data-skin="fournil"]:not([data-theme="light"]){--bg:#1b140f;--surface:#261c15;--sunk:#30241b;--ink:#f4eadf;--muted:#c4ae9b;--line:#3d2f24;--accent:#f08a52;--accent-ink:#1b0f08;--tint:#3a2418;--ok:#8fd17f;--ok-tint:#1e2e19;color-scheme:dark;--hero:#0f0a07;--hero-ink:#f4eadf;--hero-muted:#c4ae9b;--hero-acc:#f0a46a;--hero-sunk:#3d2f24}}
+:root[data-skin="fournil"][data-theme="dark"]{--bg:#1b140f;--surface:#261c15;--sunk:#30241b;--ink:#f4eadf;--muted:#c4ae9b;--line:#3d2f24;--accent:#f08a52;--accent-ink:#1b0f08;--tint:#3a2418;--ok:#8fd17f;--ok-tint:#1e2e19;color-scheme:dark;--hero:#0f0a07;--hero-ink:#f4eadf;--hero-muted:#c4ae9b;--hero-acc:#f0a46a;--hero-sunk:#3d2f24}
 :root[data-skin="nuit"],:root[data-skin="nuit"]:not([data-theme="light"]){--bg:#0b0d10;--surface:#15181d;--sunk:#1e232a;--ink:#ffffff;--muted:#c3cad3;--line:#39414b;--accent:#ffd34d;--accent-ink:#111111;--tint:#2d2812;--ok:#6ee7a0;--ok-tint:#123222;--warn:#ffb454;--warn-tint:#33240f;--bad:#ff8f86;--bad-tint:#3a1a18;color-scheme:dark}
 :root[data-skin="arcade"]{--bg:#f3f0ff;--surface:#ffffff;--sunk:#e9e3ff;--ink:#1d1340;--muted:#5b5280;--line:#d8cff7;--accent:#6a3cf0;--accent-ink:#ffffff;--tint:#ebe4ff;--ok:#0f8a5f;--ok-tint:#dcf5ea;--warn:#b35f00;--warn-tint:#ffeed6;--r:18px}
 @media (prefers-color-scheme: dark){:root[data-skin="arcade"]:not([data-theme="light"]){--bg:#120d26;--surface:#1d1640;--sunk:#271e52;--ink:#f2eeff;--muted:#b8aee0;--line:#362b6b;--accent:#a78bff;--accent-ink:#120d26;--tint:#2c2160;--ok:#5fe0a8;--ok-tint:#123526;color-scheme:dark}}
@@ -260,6 +263,21 @@ details.sec>summary .vid{font-family:var(--f-body);font-size:12px;font-weight:70
 .seg button{appearance:none;border:0;background:none;font:inherit;font-weight:700;color:var(--muted);min-height:44px;border-radius:9px;cursor:pointer}
 .seg button.on{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .pwdwrap{display:flex;gap:8px;align-items:center}.pwdwrap input{flex:1;min-width:0}
+
+/* ---------- accueil version A ---------- */
+.hero2{background:var(--hero);color:var(--hero-ink);border-radius:24px;padding:20px;margin-top:4px}
+.hero2 h1{color:inherit;font-size:25px}.hero2 .eyebrow{color:var(--hero-acc)}.hero2 .hmut{color:var(--hero-muted)}
+.hero2 .wring{flex:none}
+.hchip{display:inline-flex;align-items:center;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--hero-sunk);color:var(--hero-ink)}
+.revrow{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.revrow:first-child{border-top:0}
+.rdot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+nav.tabs .tab{min-width:0;white-space:nowrap}
+.tab.fab{flex:0 0 auto;align-self:center;width:60px;height:60px;min-height:60px;margin:-26px 4px 0;border-radius:50%;background:var(--accent);color:var(--accent-ink);padding:0;justify-content:center;box-shadow:0 4px 0 var(--ink)}
+.tab.fab svg{width:26px;height:26px}
+.conf{display:flex;flex-direction:column;gap:8px}
+.conf .row{gap:8px}.conf .btn{flex:1}
+.fbmeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px}
 </style>
 
 <header class="top"><div class="wrap">
@@ -271,6 +289,7 @@ details.sec>summary .vid{font-family:var(--f-body);font-size:12px;font-weight:70
 <nav class="tabs" aria-label="Navigation"><div class="wrap">
   <button class="tab" data-act="nav" data-v="home" id="tab-home"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z" fill="none" stroke="currentColor" stroke-width="2"/></svg>Accueil</button>
   <button class="tab" data-act="nav" data-v="comps" id="tab-comps"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 019 9h-9z" fill="currentColor"/></svg>Compétences</button>
+  <button class="tab fab" data-act="quick" id="tab-quick" aria-label="Réviser maintenant"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
   <button class="tab" data-act="nav" data-v="glossaire" id="tab-glossaire"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z M5 17a3 3 0 013-3h11" fill="none" stroke="currentColor" stroke-width="2"/></svg>Glossaire</button>
   <button class="tab" data-act="nav" data-v="prof" id="tab-prof"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6" fill="none" stroke="currentColor" stroke-width="2"/></svg>Formateur</button>
   <button class="tab" data-act="nav" data-v="admin" id="tab-admin" hidden><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Admin</button>
@@ -469,7 +488,7 @@ function start(mode, mid){
   prepQ(); save(); go("quiz");
 }
 function prepQ(){
-  const s = S.session, q = QS[s.qs[s.i]]; s.done = false; s.pick = []; s.val = "";
+  const s = S.session, q = QS[s.qs[s.i]]; s.done = false; s.pick = []; s.val = ""; s.conf = null;
   if(!q){ s.res.push({id:s.qs[s.i], ok:false, skip:true}); return; }
   if(q.type === "ordre"){ let o, n = 0; do{ o = shuffle(q.choix.map((_, i) => i)); } while(o.length > 1 && isOrderOk(q, o) && n++ < 20); s.cur = o; }
   if(q.type === "assoc"){ s.opts = shuffle([...new Set(q.paires.map(p => p[1]))]); s.cur = q.paires.map(() => ""); }
@@ -486,6 +505,7 @@ function check(){
   else if(q.type === "ouverte"){ ok = s.tick.length >= q.requis; S.open = S.open || []; S.open.unshift({id:q.id, day:today(), text:s.text, got:s.tick.length, tot:q.points.length, ok}); S.open = S.open.slice(0, 60); }
   else if(q.type === "calcul"){ const v = parseFloat(String(s.val).replace(/\s| /g, "").replace(",", ".")); ok = !isNaN(v) && Math.abs(v - q.reponse) <= (q.tolerance||0) + 1e-9; }
   s.res.push({id:q.id, ok}); leitner(q.id, ok); touch();
+  if(ok && s.conf === "doute" && s.mode !== "exam"){ const r = S.q[q.id]; r.box = Math.min(r.box, 2); r.due = today() + INTERVALS[r.box - 1]; }
   if(s.mode === "review") reviewComp(q.competence, ok); else if(s.mode !== "exam") raise(q.competence, 1);
   if(s.mode === "exam"){ save(); next(); return; }
   s.done = true; s.ok = ok; save(); render();
@@ -571,25 +591,49 @@ function onboard(){
   <button class="btn block" type="submit">Commencer</button></form>
   <p class="notice">${ONLINE ? "Ta progression est sauvegardée en ligne pour toi et ton formateur. On ne te demande ni nom de famille, ni date de naissance." : "<b>Version d'essai.</b> Ta progression reste sur ce téléphone. On ne te demande ni nom de famille, ni date de naissance."}</p>`;
 }
+/* ---------- accueil (version A « Fournil ») ---------- */
+const WEEK_GOAL = 4;
+const GRADES = [[0, "Commis"], [.25, "Demi-chef de partie"], [.5, "Chef de partie"], [.75, "Sous-chef"], [.95, "Chef"]];
+function weekDays(){ const wk = x => Math.floor((x + 3) / 7), w = wk(today()); return new Set(S.days.filter(d => wk(d) === w)).size; }
+function gradeInfo(){ const cc = pMods().flatMap(m => m.competences); const pct = cc.length ? cc.filter(c => st(c.id) >= 3).length / cc.length : 0;
+  let g = GRADES[0][1]; GRADES.forEach(([min, n]) => { if(pct >= min) g = n; }); return {nom:g, pct}; }
+function weekRing(n){ const r = 35, C = 2 * Math.PI * r, f = Math.min(1, n / WEEK_GOAL);
+  return `<svg class="wring" width="84" height="84" viewBox="0 0 84 84" role="img" aria-label="${n} séance${n > 1 ? "s" : ""} sur ${WEEK_GOAL} cette semaine"><circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--hero-sunk)" stroke-width="9"/>${f ? `<circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--hero-acc)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${(C * f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 42 42)"/>` : ""}<text x="42" y="42" text-anchor="middle" font-family="var(--f-display)" font-weight="700" font-size="22" fill="var(--hero-ink)">${Math.min(n, WEEK_GOAL)}/${WEEK_GOAL}</text><text x="42" y="58" text-anchor="middle" font-family="var(--f-body)" font-size="10" fill="var(--hero-muted)">séances</text></svg>`; }
+function suggestMod(){ return pMods().find(m => !modAcquired(m.id)) || pMods()[0]; }
+function quickStart(){ if(S.session){ go("quiz"); return; } if(dueList().length){ start("review"); return; }
+  const m = suggestMod(); if(m && DATA.questions.some(q => q.module === m.id)) start("practice", m.id); else if(m) go("module", m.id); }
 function home(){
-  const due = dueList(), sk = streak(), p = S.profile, s = S.session;
-  const suggest = s ? null : (pMods().find(m => !modAcquired(m.id)) || pMods()[0]);
-  const resume = s
-    ? `<div class="card"><span class="eyebrow">Reprendre</span><h3>${s.mid && MOD[s.mid] ? esc(MOD[s.mid].titre) : MODE_LBL[s.mode]}</h3>
-       <p class="muted">${MODE_LBL[s.mode]} · question ${s.i + 1} sur ${s.qs.length}</p><button class="btn ghost" data-act="go" data-v="quiz">Continuer</button></div>`
-    : `<div class="card"><span class="eyebrow">Prochaine étape</span><h3>${esc(suggest.titre)}</h3>
-       <p class="muted">${suggest.competences.filter(c => st(c.id) >= 3).length} compétence(s) acquise(s) sur ${suggest.competences.length}</p>
-       <button class="btn ghost" data-act="mod" data-v="${suggest.id}">Ouvrir le module</button></div>`;
+  const due = dueList(), sk = streak(), p = S.profile, s = S.session, wd = weekDays(), gr = gradeInfo();
+  const h = new Date().getHours(), hello = h >= 18 || h < 5 ? "Bonsoir" : "Bonjour";
+  const left = WEEK_GOAL - wd;
+  const hero = `<section class="hero2"><div class="row" style="gap:16px;align-items:center">${weekRing(wd)}
+     <div class="stack grow" style="gap:6px"><span class="eyebrow">${esc(curP().titre)}</span><h1>${hello} ${esc(p.pseudo)}</h1>
+     <p class="small hmut">${left > 0 ? `Encore ${left} séance${left > 1 ? "s" : ""} pour tenir ton objectif de la semaine.` : "Objectif de la semaine atteint, bravo !"}</p>
+     <div class="row wrapr" style="gap:6px"><span class="hchip" title="Grade selon les compétences acquises">${esc(gr.nom)} · ${Math.round(gr.pct * 100)} %</span><span class="hchip" title="Jours de révision d'affilée">${sk} j de suite</span></div></div></div></section>`;
+  const suggest = s ? null : suggestMod();
+  let cont = "";
+  if(s){ const t = s.mid && MOD[s.mid] ? MOD[s.mid].titre : MODE_LBL[s.mode];
+    cont = `<div class="card"><div class="row"><span class="eyebrow grow" style="color:var(--accent)">Continuer</span><span class="small muted">${MODE_LBL[s.mode]}</span></div>
+      <h2>${esc(t)}</h2><span class="bar" aria-hidden="true"><i style="width:${Math.round(s.i / s.qs.length * 100)}%;background:var(--accent)"></i></span>
+      <div class="row"><span class="small muted grow">Question ${s.i + 1} sur ${s.qs.length}</span><button class="btn" data-act="go" data-v="quiz">Reprendre</button></div></div>`; }
+  else if(suggest){ const pc = modPct(suggest.id), nxt = suggest.competences.find(c => st(c.id) < 3);
+    cont = `<div class="card"><div class="row"><span class="eyebrow grow" style="color:var(--accent)">Prochaine étape</span><span class="small muted">${Math.round(pc * 100)} % acquis</span></div>
+      <h2>${esc(suggest.titre)}</h2><span class="bar" aria-hidden="true"><i style="width:${Math.round(pc * 100)}%;background:var(--accent)"></i></span>
+      <div class="row"><span class="small muted grow">${nxt ? `Prochaine notion : ${esc(nxt.libelle)}` : "Module acquis : entretiens-le."}</span><button class="btn" data-act="mod" data-v="${suggest.id}">Ouvrir</button></div></div>`; }
+  let rev;
+  if(due.length){ const per = {}; due.forEach(id => { const q = QS[id]; (per[q.competence] = per[q.competence] || []).push(id); });
+    const rows = Object.entries(per).sort((a, b) => b[1].length - a[1].length).slice(0, 3).map(([cid, ids]) => { const c = COMP[cid], m = c && MOD[c.module];
+      return `<div class="revrow"><span class="rdot" aria-hidden="true"></span><div class="grow stack" style="gap:1px"><b class="small">${esc(c ? c.libelle : cid)}</b><span class="small muted">${esc(m ? m.court : "")}</span></div><span class="small" style="font-weight:700;color:var(--accent);white-space:nowrap">${ids.length} q.</span></div>`; }).join("");
+    rev = `<div class="stack"><div class="row"><h2 class="grow">À revoir avant d'oublier</h2><span class="small muted">${due.length} question${due.length > 1 ? "s" : ""}</span></div>
+      <div class="card" style="gap:0;padding:4px 16px">${rows}</div>
+      <button class="btn block" data-act="review" ${s ? "disabled" : ""}>Réviser maintenant · environ ${Math.max(1, Math.ceil(due.length * 20 / 60))} min</button>${s ? `<span class="small muted">Termine d'abord ta session en cours.</span>` : ""}</div>`; }
+  else rev = `<div class="card"><h3>Rien à revoir aujourd'hui</h3><p class="small muted">Les questions déjà vues reviennent au bon moment : 1, 3, 7, 14 puis 30 jours.</p></div>`;
   const lastExam = (S.exams||[]).slice(-1)[0];
-  return `<div class="row"><div class="grow"><span class="eyebrow">${esc(curP().titre)}</span><h1>Bonjour ${esc(p.pseudo)}</h1></div>
-     <span class="chip acc" title="Jours de révision d'affilée">${sk} j de suite</span></div>
+  return `${hero}
    ${FORMS.length > 1 && canPickForm() ? `<label class="field" for="homeForm"><span class="small muted">Ma formation</span>
      <select id="homeForm" data-act="homeform">${FORMS.map(f => `<option value="${f.id}" ${f.id === curP().id ? "selected" : ""}>${esc(f.titre)}</option>`).join("")}</select></label>` : ""}
-   <div class="card hero"><span class="eyebrow" style="color:inherit;opacity:.85">Révisions du jour</span>
-     ${due.length ? `<div class="row"><span class="big-num">${due.length}</span><span>question${due.length>1?"s":""}<br><span class="muted">environ ${Math.max(1, Math.ceil(due.length*20/60))} min</span></span></div>
-       <button class="btn light block" data-act="review">Réviser maintenant</button>`
-     : `<p>Rien à réviser aujourd'hui. Les questions déjà vues reviendront au bon moment (1, 3, 7, 14 puis 30 jours).</p>`}</div>
-   ${resume}
+   ${cont}
+   ${rev}
    <div class="card"><span class="eyebrow">Épreuve blanche</span><h3>${EXAM_N} questions mélangées · ${EXAM_MIN} min</h3>
      <p class="small muted">Comme à l'examen : pas de correction avant la fin. ${lastExam ? `Dernier score : ${lastExam.good}/${lastExam.n}.` : ""}</p>
      <button class="btn ghost" data-act="exam" ${s ? "disabled" : ""}>Commencer l'épreuve</button>${s ? `<span class="small muted">Termine d'abord ta session en cours.</span>` : ""}</div>
@@ -629,6 +673,9 @@ function fiche(mid){
   <p class="small muted">Les mots soulignés en pointillé sont expliqués : touche-les.</p>
   <button class="btn block" data-act="practice" data-v="${mid}">M'entraîner maintenant</button>`;
 }
+function fbMeta(q){ const r = S.q[q.id], s = S.session; if(!r || !s || s.mode === "exam") return "";
+  const d = r.due - today(), when = d <= 1 ? "demain" : `dans ${d} jours`;
+  return `<div class="fbmeta"><span class="grow small">Cette question reviendra ${when}.</span>${MOD[q.module] && MOD[q.module].fiche && MOD[q.module].fiche.sections.length ? `<button class="link" data-act="fiche" data-v="${q.module}">Revoir la fiche</button>` : ""}</div>`; }
 function quiz(){
   const s = S.session; if(!s) return home();
   const q = QS[s.qs[s.i]]; if(!q){ setTimeout(next, 0); return ""; }
@@ -640,7 +687,9 @@ function quiz(){
     body = `<div class="opts" role="group" aria-label="Réponses">${s.view.map(i => { const on = s.pick.includes(i); let cls = q.type === "multi" ? "" : "round";
       if(s.done){ if(q.bonnes.includes(i)) cls += " right"; else if(on) cls += " wrong"; }
       return `<button class="opt ${cls}" aria-pressed="${on}" data-act="pick" data-v="${i}" ${s.done ? "disabled" : ""}><span class="mk">${on ? "✓" : ""}</span><span>${esc(q.choix[i])}</span></button>`; }).join("")}</div>
-      ${(q.type === "multi" || exam) && !s.done ? `<button class="btn block" data-act="check" ${s.pick.length ? "" : "disabled"}>Valider ma réponse</button>` : ""}`;
+      ${s.done ? "" : exam ? `<button class="btn block" data-act="check" ${s.pick.length ? "" : "disabled"}>Valider ma réponse</button>`
+        : s.pick.length ? `<div class="conf"><span class="small muted">Tu es sûr·e de ta réponse ? Choisis pour valider.</span><div class="row"><button class="btn" data-act="conf" data-v="sur">Sûr·e</button><button class="btn ghost" data-act="conf" data-v="doute">J'hésite</button></div></div>`
+        : `<span class="small muted">Choisis ta réponse${q.type === "multi" ? "s" : ""}, puis dis si tu es sûr·e.</span>`}`;
   } else if(q.type === "ordre"){
     body = `<div class="opts">${s.cur.map((ci, pos) => `<div class="ord"><span class="n">${pos + 1}</span><span class="t">${esc(q.choix[ci])}</span>
       ${s.done ? "" : `<button class="icon" aria-label="Monter" data-act="up" data-v="${pos}" ${pos === 0 ? "disabled" : ""}>↑</button><button class="icon" aria-label="Descendre" data-act="down" data-v="${pos}" ${pos === s.cur.length - 1 ? "disabled" : ""}>↓</button>`}</div>`).join("")}</div>
@@ -672,7 +721,7 @@ function quiz(){
     else if(q.type === "calcul") sol = `<p><b>Réponse : ${fmt(q.reponse)} ${esc(q.unite)}</b></p>`;
     fb = (q.type === "ouverte"
       ? `<div class="feedback ${s.ok ? "ok" : "ko"}" role="status"><span class="verdict">${s.ok ? "Réponse complète" : "Réponse incomplète"}</span><p>${s.tick.length} point(s) clé(s) sur ${q.points.length}. ${s.ok ? "Ta réponse est gardée pour ton formateur." : "Relis la réponse modèle : cette question reviendra demain."}</p></div>`
-      : `<div class="feedback ${s.ok ? "ok" : "ko"}" role="status"><span class="verdict">${s.ok ? "Bonne réponse" : "Pas tout à fait"}</span>${!s.ok || q.type === "ordre" ? sol : ""}<p>${esc(q.explication)}</p></div>`)
+      : `<div class="feedback ${s.ok ? "ok" : "ko"}" role="status"><span class="verdict">${s.ok ? (s.conf === "doute" ? "Bonne réponse, même en hésitant" : "Bonne réponse") : (s.conf === "sur" ? "Pas tout à fait : attention, tu étais sûr·e" : "Pas tout à fait")}</span>${!s.ok || q.type === "ordre" ? sol : ""}<p>${esc(q.explication)}</p>${fbMeta(q)}</div>`)
       + `<button class="btn block" data-act="next">${s.i + 1 < s.qs.length ? "Question suivante" : "Voir mon résultat"}</button>`;
   }
   return `<div class="row"><button class="link" data-act="quit">${exam ? "Abandonner" : "Quitter"}</button><span class="grow"></span>
@@ -1492,18 +1541,18 @@ document.addEventListener("click", e => {
 
 /* ---------- modèles d'interface (thèmes) ---------- */
 const SKINS = [
+  {id:"fournil", nom:"Fournil", desc:"Farine, chocolat et caramel (par défaut)", c:["#f6f1e9", "#ffffff", "#2a1e17", "#2a1e17"]},
   {id:"labo", nom:"Labo", desc:"Inox et bleu, sobre et net", c:["#eef2f5", "#ffffff", "#1f4fd1", "#13202b"]},
-  {id:"fournil", nom:"Fournil", desc:"Tons chauds de croûte et de farine", c:["#f6efe4", "#fffaf2", "#b0441a", "#2b1d12"]},
   {id:"nuit", nom:"Nuit", desc:"Fond noir, fort contraste, repose les yeux", c:["#0b0d10", "#15181d", "#ffd34d", "#ffffff"]},
   {id:"arcade", nom:"Arcade", desc:"Coloré et arrondi, esprit jeu", c:["#f3f0ff", "#ffffff", "#6a3cf0", "#1d1340"]},
 ];
 function getPref(k, d){ try{ return localStorage.getItem("labotechno-" + k) || d; }catch(e){ return d; } }
 function setPref(k, v){ try{ localStorage.setItem("labotechno-" + k, v); }catch(e){} }
-function applySkin(){ const r = document.documentElement; r.dataset.skin = getPref("skin", "labo"); r.dataset.taille = getPref("taille", "normal");
+function applySkin(){ const r = document.documentElement; r.dataset.skin = getPref("skin", "fournil"); r.dataset.taille = getPref("taille", "normal");
   const m = document.querySelector('meta[name="theme-color"]'); const s = SKINS.find(x => x.id === r.dataset.skin) || SKINS[0]; if(m) m.setAttribute("content", s.c[2]); }
 applySkin();
 function skinPicker(){
-  const cur = getPref("skin", "labo"), big = getPref("taille", "normal") === "grand";
+  const cur = getPref("skin", "fournil"), big = getPref("taille", "normal") === "grand";
   return `<div class="card"><h2>Apparence</h2><p class="small muted">Choisis le modèle d'interface. Le choix est gardé sur cet appareil.</p>
    <div class="skins">${SKINS.map(s => `<button class="skin ${s.id === cur ? "sel" : ""}" data-act="skin" data-v="${s.id}" aria-pressed="${s.id === cur}">
      <span class="sprev" style="background:${s.c[0]}"><span class="sbar" style="background:${s.c[1]};color:${s.c[3]}">Labo</span><span class="scard" style="background:${s.c[1]}"><i style="background:${s.c[3]};opacity:.75"></i><i style="background:${s.c[3]};opacity:.35;width:60%"></i></span><span class="sbtn" style="background:${s.c[2]}"></span></span>
@@ -1669,10 +1718,11 @@ document.addEventListener("click", async e => {
   else if(a === "practice") start("practice", v);
   else if(a === "validate"){ if(canValidate(v).ok) start("validation", v); }
   else if(a === "review") start("review");
+  else if(a === "quick") quickStart();
   else if(a === "exam"){ if(!S.session) start("exam"); }
   else if(a === "pick" && s && !s.done){ const i = +v, q = QS[s.qs[s.i]];
-    if(q.type === "multi" || s.mode === "exam"){ s.pick = q.type === "multi" ? (s.pick.includes(i) ? s.pick.filter(x => x !== i) : [...s.pick, i]) : [i]; save(); render(); }
-    else { s.pick = [i]; check(); } }
+    s.pick = q.type === "multi" ? (s.pick.includes(i) ? s.pick.filter(x => x !== i) : [...s.pick, i]) : [i]; save(); render(); }
+  else if(a === "conf" && s && !s.done && s.pick.length){ s.conf = v; check(); }
   else if(a === "up" || a === "down"){ const i = +v, j = a === "up" ? i - 1 : i + 1; [s.cur[i], s.cur[j]] = [s.cur[j], s.cur[i]]; save(); render();
     const f = document.querySelector(`[data-act="${a}"][data-v="${j}"]`); if(f && !f.disabled) f.focus(); }
   else if(a === "check") check();
