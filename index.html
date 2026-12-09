@@ -1548,15 +1548,12 @@ const SKINS = [
 ];
 function getPref(k, d){ try{ return localStorage.getItem("labotechno-" + k) || d; }catch(e){ return d; } }
 function setPref(k, v){ try{ localStorage.setItem("labotechno-" + k, v); }catch(e){} }
-function applySkin(){ const r = document.documentElement; r.dataset.skin = getPref("skin", "fournil"); r.dataset.taille = getPref("taille", "normal");
+function applySkin(){ const r = document.documentElement; r.dataset.skin = "fournil"; try{ localStorage.removeItem("labotechno-skin"); }catch(e){} r.dataset.taille = getPref("taille", "normal");
   const m = document.querySelector('meta[name="theme-color"]'); const s = SKINS.find(x => x.id === r.dataset.skin) || SKINS[0]; if(m) m.setAttribute("content", s.c[2]); }
 applySkin();
 function skinPicker(){
-  const cur = getPref("skin", "fournil"), big = getPref("taille", "normal") === "grand";
-  return `<div class="card"><h2>Apparence</h2><p class="small muted">Choisis le modèle d'interface. Le choix est gardé sur cet appareil.</p>
-   <div class="skins">${SKINS.map(s => `<button class="skin ${s.id === cur ? "sel" : ""}" data-act="skin" data-v="${s.id}" aria-pressed="${s.id === cur}">
-     <span class="sprev" style="background:${s.c[0]}"><span class="sbar" style="background:${s.c[1]};color:${s.c[3]}">Labo</span><span class="scard" style="background:${s.c[1]}"><i style="background:${s.c[3]};opacity:.75"></i><i style="background:${s.c[3]};opacity:.35;width:60%"></i></span><span class="sbtn" style="background:${s.c[2]}"></span></span>
-     <b>${s.nom}</b><span class="small muted">${s.desc}</span></button>`).join("")}</div>
+  const big = getPref("taille", "normal") === "grand";
+  return `<div class="card"><h2>Lecture</h2>
    <label class="chk" for="bigtxt"><input type="checkbox" id="bigtxt" data-act="bigtxt" ${big ? "checked" : ""}><span><b>Texte plus grand</b><span class="small muted" style="display:block">Pour lire plus confortablement.</span></span></label></div>`;
 }
 document.addEventListener("click", e => { const b = e.target.closest('[data-act="skin"]'); if(!b) return; setPref("skin", b.dataset.v); applySkin(); render(); });
